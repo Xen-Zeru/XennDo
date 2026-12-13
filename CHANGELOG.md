@@ -2,6 +2,19 @@
 
 All notable changes to XennDo are documented in this file.
 
+## [1.0.1] — 2026-12-13
+
+### Maintenance release
+
+- Professional GitHub repository presentation: redesigned README with prominent APK download, version/SHA-256 table, and organized feature documentation
+- Added GitHub social preview image (`docs/social-preview.png`, 1280×640)
+- Added `CHANGELOG.md`, `CONTRIBUTING.md`, and `SECURITY.md` for contributors and security reporters
+- Added `docs/screenshots/README.md` documenting required screenshot assets
+- Added `docs/social-preview-spec.md` with social preview design specification
+- Updated `docs/RELEASE_CHECKLIST.md` to reflect v1.0.0 publication
+- Fixed latest-release badge to exclude pre-release builds
+- Repository topics and description configured on GitHub
+
 ## [1.0.0] — 2026-12-13
 
 ### First public release
