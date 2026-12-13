@@ -18,14 +18,14 @@ account or backend service.
 
 ## Download XennDo
 
-No public release is published yet. Build and install locally from source:
+[![Download Android APK](https://img.shields.io/badge/Download-Android%20APK-007F75?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Xen-Zeru/XennDo/releases/download/v1.0.0/XennDo-v1.0.0.apk) **Production release — v1.0.0, signed.**
 
-```bash
-flutter build apk --debug
-adb install -r build/app/outputs/flutter-apk/app-debug.apk
-```
+[All releases](https://github.com/Xen-Zeru/XennDo/releases)
 
-See **Getting started → Android: build and install a development APK** below.
+SHA-256: `674c893cc8d9b898f0335c558b0300c105e9055eaf43644f5351f2ebe6315b0d`
+
+**iPhone — Coming soon.** iOS distribution is being prepared. iOS source
+support is not an installable release.
 
 | Platform | Status |
 | --- | --- |
