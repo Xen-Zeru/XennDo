@@ -18,12 +18,14 @@ account or backend service.
 
 ## Download XennDo
 
-[![Download Android APK](https://img.shields.io/badge/Download-Android%20APK-007F75?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Xen-Zeru/XennDo/releases/download/v1.0.0-android-testing.1/app-debug.apk) **Testing build — debug-signed, not production-ready.**
+No public release is published yet. Build and install locally from source:
 
-[All releases](https://github.com/Xen-Zeru/XennDo/releases)
+```bash
+flutter build apk --debug
+adb install -r build/app/outputs/flutter-apk/app-debug.apk
+```
 
-**iPhone — Coming soon.** iOS distribution is being prepared. iOS source
-support is not an installable release.
+See **Getting started → Android: build and install a development APK** below.
 
 | Platform | Status |
 | --- | --- |
@@ -324,4 +326,4 @@ iPhone verification.
 
 ## Developer
 
-Developed by **Jan Lester B. Ibañez**.
+Developed by **Xenn Jan**.
