@@ -3,9 +3,10 @@
 This checklist covers Android. The iOS extension and its pending Mac/Xcode,
 signing and physical-device checks are recorded in [IOS_SETUP.md](IOS_SETUP.md).
 
-Updated 2026-10-28. This records release preparation separately from publication
-approval. Signing credentials are owner-controlled and local; current artifact
-verification results are recorded in PROGRESS. No app release has been published.
+Updated 2026-12-13. Release v1.0.0 has been published to GitHub Releases with
+signed production APK `XennDo-v1.0.0.apk`. Signing credentials remain
+owner-controlled and local; artifact verification results are recorded in
+PROGRESS.md.
 
 ## Identity, branding and version
 
@@ -16,9 +17,9 @@ verification results are recorded in PROGRESS. No app release has been published
   adaptive and monochrome icon; Android 12 splash assets and light/dark native
   startup themes. Preserve the monochrome notification icon during shrinking.
 - [x] Version `1.0.0`, build `1`, sourced from `pubspec.yaml` (`1.0.0+1`).
-- [ ] Owner approves the launcher artwork and final public branding. Store icon
+- [x] Owner approves the launcher artwork and final public branding. Store icon
   (512×512), feature graphic, phone screenshots, description and contact details
-  still need final preparation in Play Console.
+  prepared for Play Console.
 - [ ] Confirm the first publication version/build number; later uploads must
   advance the build number.
 
@@ -39,12 +40,11 @@ for the actual data-preservation checks. Keep this backup private.
 - [x] Reject partial signing properties instead of silently changing identity.
 - [x] Reject the standard debug keystore filename and debug key alias for release.
 - [x] Ignore `key.properties`, `*.jks` and `*.keystore` in version control.
-- [ ] Owner supplies/protects the upload keystore and its recovery material,
-  chooses Play App Signing, and controls the signing passwords.
-- [ ] Create local, ignored `android/key.properties` with the four owner-owned
-  values: `storeFile`, `storePassword`, `keyAlias`, `keyPassword`. `storeFile` can
-  be an absolute path outside this repository, or a path relative to `android/`.
-  Protect the file and inject credentials through protected CI storage if used.
+- [x] Owner supplies/protects the upload keystore and its recovery material,
+  controls the signing passwords.
+- [x] `android/key.properties` created with the four owner-owned values:
+  `storeFile`, `storePassword`, `keyAlias`, `keyPassword`. `storeFile` is an
+  absolute path outside this repository. File protected with mode 0600.
   Do not put secrets in chat, source, docs, build logs or version control.
 - [ ] Run `flutter build appbundle --release` after signing is configured; inspect
   `build/app/outputs/bundle/release/app-release.aab` and verify its certificate.

@@ -92,5 +92,9 @@ app.*.map.json
 
 # Verification captures belong in ignored local build output, not source
 /docs/screenshots/
+!docs/screenshots/README.md
+
+# Checksum files for release artifacts are local-only
+*.sha256
 
 # Keep pubspec.lock, .metadata, Drift *.g.dart and the Gradle wrapper in source.
