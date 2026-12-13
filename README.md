@@ -4,7 +4,7 @@
   <p>A personal offline task planner for Android, built with Flutter and Material 3.</p>
   <p>
     <a href="https://github.com/Xen-Zeru/XennDo/releases/latest">
-      <img alt="Latest release" src="https://img.shields.io/github/v/release/Xen-Zeru/XennDo?include_prereleases&label=latest&color=007F75">
+      <img alt="Latest release" src="https://img.shields.io/github/v/release/Xen-Zeru/XennDo?label=latest&color=007F75">
     </a>
     <img alt="Android API 24+" src="https://img.shields.io/badge/Android-API%2024%2B-3DDC84?logo=android&logoColor=white">
     <img alt="Flutter" src="https://img.shields.io/badge/Flutter-3.47.6-02569B?logo=flutter&logoColor=white">
